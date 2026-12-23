@@ -29,3 +29,21 @@ The latter uses Q_i = gain * benefit_i - cost * effort_i + inertia * I(previous 
 Sweep uses common random seeds across a gain/inertia grid, averages independent simulated trajectories and conditions on effort sensitivity and temperature. All inputs and units are arbitrary except the separate published PET reconstruction.
 
 Local Node 22 verification: eight unit/invariant tests passed (reference occupancy, RNG, softmax, schedule, reproducibility, limiting regimes, path dependence and grid). No dependencies.
+
+## 03 — Visual atlas
+
+Built a dependency-free responsive HTML instrument. The four visual modules use the JSON evidence ledger and the tested JS kernel. Source cards cite their primary publication and display study limitations. The phase map has a distinct evidence class from PET and trial results; no drug-to-policy mapping exists.
+
+Design: dark neutral research instrument, large editorial title, restrained chart colors, responsive layout, explicit chart axes. The model state is in memory only; no tracking, remote analytics or personal inputs.
+
+Browser verification: direct HTTP navigation was blocked by the execution environment, so used Chromium with a local in-memory DOM, injected unchanged model and application logic and a shortened source-card fixture containing the same chart numbers. Verified 1440px desktop and 390px mobile, no horizontal overflow or page errors, occupancy values, both NET regions, 425 heatmap cells, preset controls, metric selection and heatmap cell selection. Inspected full-page screenshots. Refined forest-plot numerical precision, heatmap axis positions, and CSV export to snapshot the configuration before generating data. Repeated the DOM tests successfully. Live hosted navigation and download behavior remain unverified. The local core and test file Git blob hashes were checked against remote files.
+
+## 04 — Research backlog
+
+1. Extract Weber et al. Tables 1–2 with dual verification; retain effect direction, variance, nested study identifiers and exclusions. Reproduce the published fit and sensitivity analyses; don't infer data from the reported R².
+2. Audit the original notes claim by claim. Restore DOI/PMID citations and fix oversimplifications: transmitter amount vs region/receptor, wanting vs liking, and ADHD diagnosis vs unmeasured baseline chemistry.
+3. Build independent experimental tasks for reward sensitivity, reversal learning, effort valuation and voluntary switching. Fit synthetic parameters to simulated observations first; quantify identifiability and parameter recovery before touching clinical data.
+4. Test structural alternatives to the persistence model: explicit switching cost, changing opportunity costs, reinforcement learning, and hysteresis. Compare predictive performance on held-out synthetic sequences.
+5. Expand the evidence ledger with preregistered searches and extraction logs; identify patient-reported outcomes separately from investigator-rated symptom scores.
+6. Add uncertainty propagation to PET only if covariance or suitable original data is available; parameter SE sweeps alone are not confidence or prediction intervals.
+7. Integrate verified data into the legacy pipeline only after preventing synthetic examples from being counted as empirical evidence.
