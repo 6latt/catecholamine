@@ -1,0 +1,193 @@
+{
+  "version": "2026-12-22.1",
+  "sources": [
+    {
+      "id": "pet",
+      "title": "Neurotransmitter transporter occupancy following administration of centanafadine sustained-release tablets",
+      "authors": "Matuskey et al.",
+      "year": 2023,
+      "kind": "Human PET · phase I",
+      "url": "https://doi.org/10.1177/02698811221140008",
+      "n": 10,
+      "locator": "Results, Figure 3 and Discussion",
+      "finding": "At 1,400 ng/mL, model-corrected NET occupancy was about 91%, DAT 47.1%, SERT 44.3%. NET apparent occupancy is lower because of radiotracer limitations.",
+      "limit": "Ten healthy male adults; earlier SR formulation. Model-based estimates, not clinical response or neurotransmitter levels."
+    },
+    {
+      "id": "rct",
+      "title": "Efficacy, Safety, and Tolerability of Centanafadine Sustained-Release Tablets in Adults With ADHD",
+      "authors": "Two phase III trials",
+      "year": 2022,
+      "kind": "Human · randomized trials",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9426730/",
+      "locator": "Results, Efficacy, Figure 3; NCT03605680 / NCT03605836",
+      "finding": "Four placebo-controlled AISRS contrasts favor the intervention at day 42.",
+      "limit": "Earlier SR formulation; shared placebo within each trial. Symptom score, not pleasure, agency or attention switching. Abstract and main Results differ slightly for two estimates; chart uses main Results."
+    },
+    {
+      "id": "weber",
+      "title": "Quantifying the inverted U: A meta-analysis of prefrontal dopamine, D1 receptors, and working memory",
+      "authors": "Weber et al.",
+      "year": 2022,
+      "kind": "Cross-species · meta-analysis",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35389678/",
+      "locator": "Abstract and Results, PMC9364670",
+      "finding": "75 included articles, 165 data points; 156 after extreme effect-size exclusion. Quadratic R² = 0.10 for dopamine and 0.26 for D1 measures.",
+      "limit": "Heterogeneous manipulations and species; extraction selected largest WM effect when task versions differed. Not an individualized response curve."
+    },
+    {
+      "id": "westbrook",
+      "title": "Dopamine promotes cognitive effort by biasing the benefits versus costs of cognitive work",
+      "authors": "Westbrook et al.",
+      "year": 2020,
+      "kind": "Human · experiment / PET",
+      "url": "https://doi.org/10.1126/science.aaz5891",
+      "locator": "Abstract; Figures 2 and 4",
+      "finding": "Cognitive-effort choice changed with methylphenidate and baseline striatal dopamine synthesis capacity.",
+      "limit": "Task-specific cognitive motivation; not a global measure of desire or proof that one parameter maps to dopamine."
+    },
+    {
+      "id": "langley",
+      "title": "Chronic escitalopram in healthy volunteers has specific effects on reinforcement sensitivity",
+      "authors": "Langley et al.",
+      "year": 2023,
+      "kind": "Human · controlled study",
+      "url": "https://doi.org/10.1038/s41386-022-01523-x",
+      "n": 66,
+      "locator": "Abstract; probabilistic reversal learning and sequential model-based/model-free task",
+      "finding": "Reduced reinforcement sensitivity in both tasks; no other significant cognitive group differences were detected.",
+      "limit": "Healthy volunteers, semi-randomized, at least 21 days; not a centanafadine or bupropion experiment. Null results are not equivalence."
+    },
+    {
+      "id": "gain",
+      "title": "An integrative theory of locus coeruleus–norepinephrine function: adaptive gain and optimal performance",
+      "authors": "Aston-Jones & Cohen",
+      "year": 2005,
+      "kind": "Review · theory",
+      "url": "https://doi.org/10.1146/annurev.neuro.28.061604.135709",
+      "locator": "Abstract and adaptive gain framework",
+      "finding": "Proposed phasic LC activity facilitates exploitation; tonic mode accompanies disengagement and exploration when utility declines.",
+      "limit": "Theory based in part on monkey physiology; not a direct mapping from medication to cognitive state."
+    },
+    {
+      "id": "mohebi",
+      "title": "Dissociable dopamine dynamics for learning and motivation",
+      "authors": "Mohebi et al.",
+      "year": 2019,
+      "kind": "Animal · experimental",
+      "url": "https://doi.org/10.1038/s41586-019-1235-y",
+      "locator": "Results and discussion",
+      "finding": "Local accumbens dopamine release and VTA firing provide dissociable signals during reward-guided behavior.",
+      "limit": "Rat task and regional measures; not a diagnostic marker for an individual."
+    }
+  ],
+  "pet": {
+    "source": "pet",
+    "referenceConcentration": 1400,
+    "units": "ng/mL",
+    "observedRangeNote": "Pooled concentration range is tracer-specific; curves are reported model fits, not raw subject observations.",
+    "parameters": [
+      {
+        "id": "net",
+        "label": "NET",
+        "ic50": 132,
+        "ic50SE": 65,
+        "apparentMax": 64,
+        "apparentMaxSE": 7,
+        "corrected": true
+      },
+      {
+        "id": "netNoThalamus",
+        "label": "NET (excluding thalamus)",
+        "ic50": 135,
+        "ic50SE": 97,
+        "apparentMax": 82,
+        "apparentMaxSE": 13,
+        "corrected": true
+      },
+      {
+        "id": "dat",
+        "label": "DAT",
+        "ic50": 1580,
+        "ic50SE": 186,
+        "apparentMax": 100,
+        "apparentMaxSE": null,
+        "corrected": false
+      },
+      {
+        "id": "sert",
+        "label": "SERT",
+        "ic50": 1760,
+        "ic50SE": 309,
+        "apparentMax": 100,
+        "apparentMaxSE": null,
+        "corrected": false
+      }
+    ]
+  },
+  "trials": {
+    "source": "rct",
+    "endpoint": "AISRS total score, day 42, LS mean difference versus placebo",
+    "direction": "negative is improvement",
+    "unit": "AISRS points",
+    "contrasts": [
+      {
+        "study": 1,
+        "doseMgPerDay": 200,
+        "estimate": -3.15,
+        "lo": -5.79,
+        "hi": -0.51,
+        "d": -0.28,
+        "p": "0.019",
+        "abstractEstimate": -3.16
+      },
+      {
+        "study": 1,
+        "doseMgPerDay": 400,
+        "estimate": -2.74,
+        "lo": -5.35,
+        "hi": -0.14,
+        "d": -0.24,
+        "p": "0.039",
+        "abstractEstimate": -2.74
+      },
+      {
+        "study": 2,
+        "doseMgPerDay": 200,
+        "estimate": -4.01,
+        "lo": -6.55,
+        "hi": -1.46,
+        "d": -0.37,
+        "p": "0.002",
+        "abstractEstimate": -4.01
+      },
+      {
+        "study": 2,
+        "doseMgPerDay": 400,
+        "estimate": -4.42,
+        "lo": -7.02,
+        "hi": -1.82,
+        "d": -0.4,
+        "p": "<0.001",
+        "abstractEstimate": -4.47
+      }
+    ]
+  },
+  "invertedU": {
+    "source": "weber",
+    "screened": 646,
+    "included": 75,
+    "points": 165,
+    "afterExclusion": 156,
+    "r2": [
+      {
+        "label": "Prefrontal dopamine",
+        "value": 0.1
+      },
+      {
+        "label": "D1 receptor measures",
+        "value": 0.26
+      }
+    ]
+  }
+}
